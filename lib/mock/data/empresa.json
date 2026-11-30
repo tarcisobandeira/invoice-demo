@@ -1,0 +1,36 @@
+{
+  "exportador": [
+    "EMBALAGENS HORIZONTE LTDA.",
+    "Rod. dos Bandeirantes, km 98 - Distrito Industrial",
+    "Campinas, SP - Brasil",
+    "CEP 13000-000",
+    "CNPJ - 00.000.000/0001-00"
+  ],
+  "localEmbarque": "CAMPINAS - SP / Brasil",
+  "dadosBancarios": [
+    {
+      "label": "Account with:",
+      "value": "Example International Bank (Intermediary Bank)"
+    },
+    {
+      "label": "Swift Code:",
+      "value": "EXAMUS00XXX - ABA: 000000000 (Intermediary Bank)"
+    },
+    {
+      "label": "Account nr:",
+      "value": "000000000 (Intermediary Bank)"
+    },
+    {
+      "label": "In favor of:",
+      "value": "Banco Exemplo S.A. - Swift code: BEXMBRSPXXX"
+    },
+    {
+      "label": "IBAN:",
+      "value": "BR00 0000 0000 0000 0000 0000 000X 0"
+    },
+    {
+      "label": "Beneficiario:",
+      "value": "Embalagens Horizonte Ltda."
+    }
+  ]
+}

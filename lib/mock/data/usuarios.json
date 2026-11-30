@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "login": "demo",
+    "nome": "Usuário Demo",
+    "perfil": "ADMIN",
+    "ativo": 1
+  },
+  {
+    "id": 2,
+    "login": "mcosta",
+    "nome": "Mariana Costa",
+    "perfil": "ADMIN",
+    "ativo": 1
+  },
+  {
+    "id": 3,
+    "login": "rsilveira",
+    "nome": "Rafael Silveira",
+    "perfil": "ADMIN",
+    "ativo": 1
+  },
+  {
+    "id": 4,
+    "login": "jalmeida",
+    "nome": "Juliana Almeida",
+    "perfil": "USUARIO",
+    "ativo": 1
+  },
+  {
+    "id": 5,
+    "login": "tnogueira",
+    "nome": "Tiago Nogueira",
+    "perfil": "USUARIO",
+    "ativo": 1
+  },
+  {
+    "id": 6,
+    "login": "pferraz",
+    "nome": "Patrícia Ferraz",
+    "perfil": "USUARIO",
+    "ativo": 0
+  }
+]

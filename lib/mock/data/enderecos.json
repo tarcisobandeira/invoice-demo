@@ -1,0 +1,178 @@
+[
+  {
+    "objId": 5001,
+    "objIdCliente": 1001,
+    "endereco": "Av. Gral. Rivera 3480",
+    "pais": "URUGUAY",
+    "cidade": "MONTEVIDEO",
+    "cep": "15335"
+  },
+  {
+    "objId": 5002,
+    "objIdCliente": 1001,
+    "endereco": "Ruta 5 km 32,500",
+    "pais": "URUGUAY",
+    "cidade": "CANELONES",
+    "cep": "11121"
+  },
+  {
+    "objId": 5003,
+    "objIdCliente": 1002,
+    "endereco": "Av. Américo Vespucio 1250, Quilicura",
+    "pais": "CHILE",
+    "cidade": "SANTIAGO",
+    "cep": "6915220"
+  },
+  {
+    "objId": 5004,
+    "objIdCliente": 1002,
+    "endereco": "Camino Lo Gallardo 880",
+    "pais": "CHILE",
+    "cidade": "SAN ANTONIO",
+    "cep": "6643445"
+  },
+  {
+    "objId": 5005,
+    "objIdCliente": 1003,
+    "endereco": "Av. Argentina 2715, Cercado",
+    "pais": "PERÚ",
+    "cidade": "LIMA",
+    "cep": "15292"
+  },
+  {
+    "objId": 5006,
+    "objIdCliente": 1003,
+    "endereco": "Av. Néstor Gambetta 6420",
+    "pais": "PERÚ",
+    "cidade": "CALLAO",
+    "cep": "15944"
+  },
+  {
+    "objId": 5007,
+    "objIdCliente": 1003,
+    "endereco": "Zona Industrial Gran Trapecio Mz. B",
+    "pais": "PERÚ",
+    "cidade": "CHIMBOTE",
+    "cep": "15346"
+  },
+  {
+    "objId": 5008,
+    "objIdCliente": 1004,
+    "endereco": "Av. Circunvalación 25 de Mayo 4100",
+    "pais": "ARGENTINA",
+    "cidade": "ROSARIO",
+    "cep": "S2890ABC"
+  },
+  {
+    "objId": 5009,
+    "objIdCliente": 1005,
+    "endereco": "Carrera 50 # 12 Sur-45",
+    "pais": "COLOMBIA",
+    "cidade": "MEDELLÍN",
+    "cep": "077871"
+  },
+  {
+    "objId": 5010,
+    "objIdCliente": 1005,
+    "endereco": "Zona Franca La Candelaria, Bodega 14",
+    "pais": "COLOMBIA",
+    "cidade": "CARTAGENA",
+    "cep": "084248"
+  },
+  {
+    "objId": 5011,
+    "objIdCliente": 1006,
+    "endereco": "Av. Artigas 3950",
+    "pais": "PARAGUAY",
+    "cidade": "ASUNCIÓN",
+    "cep": "1665"
+  },
+  {
+    "objId": 5012,
+    "objIdCliente": 1006,
+    "endereco": "Ruta Luque–San Bernardino km 4",
+    "pais": "PARAGUAY",
+    "cidade": "LUQUE",
+    "cep": "2552"
+  },
+  {
+    "objId": 5013,
+    "objIdCliente": 1007,
+    "endereco": "Av. Juan Pablo II 2850, Zona Industrial",
+    "pais": "BOLIVIA",
+    "cidade": "EL ALTO",
+    "cep": ""
+  },
+  {
+    "objId": 5014,
+    "objIdCliente": 1007,
+    "endereco": "Parque Industrial PI-12",
+    "pais": "BOLIVIA",
+    "cidade": "SANTA CRUZ DE LA SIERRA",
+    "cep": ""
+  },
+  {
+    "objId": 5015,
+    "objIdCliente": 1008,
+    "endereco": "Camino a Penco 1720",
+    "pais": "CHILE",
+    "cidade": "CONCEPCIÓN",
+    "cep": "9052531"
+  },
+  {
+    "objId": 5016,
+    "objIdCliente": 1009,
+    "endereco": "Ruta Nacional 9 km 695",
+    "pais": "ARGENTINA",
+    "cidade": "CÓRDOBA",
+    "cep": "S2026ABC"
+  },
+  {
+    "objId": 5017,
+    "objIdCliente": 1009,
+    "endereco": "Bv. Sarmiento 1540",
+    "pais": "ARGENTINA",
+    "cidade": "VILLA MARÍA",
+    "cep": "S2968GHJ"
+  },
+  {
+    "objId": 5018,
+    "objIdCliente": 1010,
+    "endereco": "Parque Industrial Mz. F Lote 7",
+    "pais": "PERÚ",
+    "cidade": "AREQUIPA",
+    "cep": "15129"
+  },
+  {
+    "objId": 5019,
+    "objIdCliente": 1010,
+    "endereco": "Av. Separadora Industrial 1985, Ate",
+    "pais": "PERÚ",
+    "cidade": "LIMA",
+    "cep": "15693"
+  },
+  {
+    "objId": 5020,
+    "objIdCliente": 1011,
+    "endereco": "Camino Carrasco 6120",
+    "pais": "URUGUAY",
+    "cidade": "MONTEVIDEO",
+    "cep": "15118"
+  },
+  {
+    "objId": 5021,
+    "objIdCliente": 1012,
+    "endereco": "Vía 40 # 73-290",
+    "pais": "COLOMBIA",
+    "cidade": "BARRANQUILLA",
+    "cep": "061242"
+  },
+  {
+    "objId": 5022,
+    "objIdCliente": 1012,
+    "endereco": "Km 3 Vía Ciénaga, Bodega 2",
+    "pais": "COLOMBIA",
+    "cidade": "SANTA MARTA",
+    "cep": "050665"
+  }
+]
